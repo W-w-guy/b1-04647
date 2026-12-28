@@ -1,0 +1,42 @@
+[PASS] [AC1] V01 brief.md 存在且 ≥800 字且含 R1-R3 与全部 F01~F14 | brief.md=1612 字 feats=14/14 缺=[]
+[PASS] [AC1] V02 data.json 5 个输入定义 + 6 组预设（各含 a/b/c/d/e） | presets=6 inputs=5 e_set=[0.75, 0.6, 0.0, 1.0, 0.5, 0.9]
+[PASS] [AC1] V03 rubric.md 24 条（Q-01..Q-24） | rows=24 first=Q-01 last=Q-24
+[PASS] [AC1] V04 参考成品 3 文件存在且非空 | index.html=1741B styles.css=1624B app.js=9834B
+[PASS] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_input.png=28588B wf_output.png=12599B wf_anim.png=23356B
+[PASS] [AC1] V35 被校验的文本文件全部纯 LF（无 CRLF） | 含 CRLF 文件数=0 []
+PARTS 4/4 brief.md=1612 字 data.json=6 组预设 reference/index.html=1741B rubric.md=24 条
+[PASS] [AC2] V06 全新目录 http=200 且结果区 7 个格子有数值 | http=200 outs=7 fresh_dir=yes
+[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:35071'] external=0
+[PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
+[PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=230
+[PASS] [AC2] V11 F03 预设表 6 行四处结果与按公式独立计算一致 | rows=6 bad=0 []
+[PASS] [AC2] V12 F04 点 P3 行后 5 个输入框被套成 P3 的数值 | inputs=[4000.0, 1.2, 9.8, 6.0, 0.0] expect=['4000', '1.2', '9.8', '6', '0.0']
+[PASS] [AC2] V13 F04 高亮行恰 1 行且为 P3 | sel_rows=1 sel_id=P3
+[PASS] [AC2] V14 F10 e=1 徽标为完全弹性且动能/高度守恒 | badge=完全弹性弹跳 h0=1.2 h1=1.2
+[PASS] [AC2] V15 F11 e=0 徽标为完全非弹性且末速相等/高度为 0 | badge=完全不弹 h1=0.0
+[PASS] [AC2] V16 F05 点播放后步数 stepCount > 0 | stepCount=97
+[PASS] [AC2] V17 F06 播放 1.6 秒内发生至少 1 次碰撞/弹跳（hitCount ≥ 1） | hitCount=48
+[PASS] [AC2] V18 F05 点暂停后步数不再增长 | step_after_pause=100 then=100
+[PASS] [AC2] V19 F11 点重置后步数与碰撞计数都归零 | step=0 hit=0
+[PASS] [AC2] V20 F09 恢复系数填 1.5 被夹到 1 并回写输入框 | in_e=1.0
+[PASS] [AC2] V21 F10 质量填 0 时报错且结果区显示「—」而非 NaN | err=质量必须大于 0 o1=—
+[PASS] [AC2] V21b F10 反向对照：质量改回正数后错误消失 | err=''
+[PASS] [AC2] V22 F07 反弹高度逐次不增（h1≥h2≥…） | rows=[('P1', 2.0, 1.125, 0.633), ('P2', 1.5, 0.54, 0.194), ('P3', 1.2, 0.0, 0.0)]
+[PASS] [AC2] V23 F08 6 组首次反弹高度都不超过初始高度 | rows=[('P1', 2.0, 1.125), ('P2', 1.5, 0.54), ('P3', 1.2, 0.0)]
+[PASS] [AC2] V38 F13 十个控件都有 label 且可被 focus | controls=10 ok=10 bad=[]
+[PASS] [AC2] V39 F14 改 data.json 里 P1 的初始高度后刷新页面，表格结果跟着变 | before=1.125 after=3.094 (b 2.0→5.5)
+[PASS] [AC3] V24 rubric 24 行 × 5 列可解析 | rows=24 cols=[5]
+[PASS] [AC3] V25 类型分布恰为 视觉6 / 功能12 / 定量6 | counts={'视觉': 6, '功能': 12, '定量': 6} expect={'视觉': 6, '功能': 12, '定量': 6}
+[PASS] [AC3] V26 阈值列全部非空 | empty=0
+[PASS] [AC3] V27 是否列只允许 是 或 否 | values=['是']
+[PASS] [AC3] V28 阈值列每条含数字 | no_digit=0
+[PASS] [AC3] V29 另一段正则独立重数恰为 24 条且与解析一致 | regex_rows=24 first=['Q-01'] last=['Q-24']
+[PASS] [AC3] V30 判定方法列全部非空 | empty=0
+[PASS] [AC4] V31 SOURCES.md 列全 4 个素材 | rel=['data.json', 'wireframes/wf_anim.png', 'wireframes/wf_input.png', 'wireframes/wf_output.png']
+[PASS] [AC4] V32 每条素材含 训练 与 改写 两词 | 训练=5 改写=5
+[PASS] [AC4] V33 sha256 与盘上文件逐位一致 | checked=4 bad=[]
+[PASS] [AC4] V34 无外链 / 第三方素材 | links=2 external=0
+[PASS] [AC5] V36 metadata：code/scene/type/rubric_count=24 | code=04647 scene=phys type=Visual Coding 物理与工程仿真 rubric_count=24
+[PASS] [AC5] V37 与相邻同场景单的关键词交集 = 0 | mine=6 inter={}
+SUMMARY 40/40 PASS | FAIL 0 | SKIP 0
