@@ -1,0 +1,7 @@
+[CAUGHT ] I01 删掉 rubric.md | V03/V24 必红 | 4 条 FAIL
+[CAUGHT ] I02 data.json 删一个字段 | V02 必红 | 2 条 FAIL
+[CAUGHT ] I03 SOURCES.md 改一位 sha | V33 必红 | 2 条 FAIL
+[CAUGHT ] I04 删掉 wireframes/wf_input.png | V05 必红 | 3 条 FAIL
+[CAUGHT ] I05 把 README.md 写成 CRLF 字节 | V35(纯 LF) 必红 | 2 条 FAIL
+INJECT 抓到 5/5（每条 [CAUGHT] = 交付物改坏后 verify 正确地变红）
+INJECT SUMMARY  抓到 5/5，未抓 0，失效 0

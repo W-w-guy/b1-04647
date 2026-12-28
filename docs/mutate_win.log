@@ -1,0 +1,8 @@
+[CAUGHT ] M01 反弹高度用 e^k 而不是 e^(2k) -> V11 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V11 F03 预设表 6 行四处结果与按公式独立计算一致 | rows=6 bad=16 [('P1', 1, '1.500', 1.125), ('P1', 2, '1.125', 0.633)]
+[CAUGHT ] M02 e=1 时徽标不再显示完全弹性 -> V14 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V14 F10 e=1 徽标为完全弹性且动能/高度守恒 | badge=非弹性弹跳 h0=1.2 h1=1.2
+[CAUGHT ] M03 e=0 时徽标不再显示完全不弹 -> V15 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V15 F11 e=0 徽标为完全非弹性且末速相等/高度为 0 | badge=非弹性弹跳 h1=0.0
+[CAUGHT ] M04 弹跳不计数 -> V17 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V17 F06 播放 1.6 秒内发生至少 1 次碰撞/弹跳（hitCount ≥ 1） | hitCount=0
+[CAUGHT ] M05 恢复系数越界不夹回 -> V20 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V20 F09 恢复系数填 1.5 被夹到 1 并回写输入框 | in_e=1.5
+[CAUGHT ] M06 质量为 0 不再报错 -> V21 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V21 F10 质量填 0 时报错且结果区显示「—」而非 NaN | err= o1=2.000
+MUTATION 抓到 6/6（每条 [CAUGHT] = 故意改坏后 verify 正确地变红；看的是 MISSED 与 INVALID 是否为 0）
+CAUGHT 6 / MISSED 0 / INVALID 0

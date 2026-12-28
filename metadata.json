@@ -1,0 +1,19 @@
+{
+ "code": "04647",
+ "pid": "13658",
+ "scene": "phys",
+ "scene_zh": "刚体碰撞",
+ "type": "Visual Coding 物理与工程仿真",
+ "difficulty": "expert",
+ "difficulty_zh": "专家",
+ "rubric_count": 24,
+ "features": 14,
+ "keywords": [
+  "小球落地弹跳",
+  "弹跳衰减系数",
+  "反弹高度",
+  "重力加速度",
+  "逐次递推",
+  "弹跳实验台"
+ ]
+}

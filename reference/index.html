@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小球落地弹跳实验台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1 id="title">小球落地弹跳实验台</h1>
+  <p class="sub" id="subtitle">一维弹跳：给定初始高度 / 恢复系数 / 重力加速度，逐次算反弹高度并动画演示</p>
+  <section class="card" id="in-card">
+    <div class="grid" id="inputs"></div>
+    <p><span id="modeBadge"></span></p>
+    <div class="outs" id="outs"></div>
+    <p id="err" role="alert"></p>
+  </section>
+  <section class="card" id="anim-card">
+    <div class="grid">
+      <label class="fld">预设
+        <select id="presetSel"></select>
+      </label>
+      <label class="fld">&nbsp;
+        <button id="applyBtn" type="button">套用预设</button>
+      </label>
+      <label class="fld">&nbsp;
+        <button id="playBtn" type="button">播放</button>
+      </label>
+      <label class="fld">&nbsp;
+        <button id="pauseBtn" type="button">暂停</button>
+      </label>
+      <label class="fld">&nbsp;
+        <button id="resetBtn" type="button">重置</button>
+      </label>
+    </div>
+    <p>步数 <b id="stepCount">0</b> ｜ 碰撞/弹跳次数 <b id="hitCount">0</b></p>
+    <canvas id="cv" width="900" height="240" role="img" aria-label="动画"></canvas>
+  </section>
+  <section class="card">
+    <h2>6 组预设结果</h2>
+    <table id="tbl">
+      <thead><tr><th>编号</th><th>名称</th><th id="c1"></th><th id="c2"></th><th id="c3"></th><th id="c4"></th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
